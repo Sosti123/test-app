@@ -35,7 +35,7 @@ spec:
           successThreshold: 1
           timeoutSeconds: 1
         ports:
-        - containerPort: 8080
+        - containerPort: 8000
           protocol: TCP
         - containerPort: 8443
           protocol: TCP
